@@ -3,244 +3,288 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Thiên Thư Cổ Đại</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600;1,700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<title>Thiên Thư Cổ Đại — Minh Triết Vượt Thời Gian</title>
+<meta name="description" content="Kinh Thánh — quyển sách của sự khôn ngoan, kho tàng minh triết hơn 3500 năm.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500;1,700&family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet">
 <style>
-:root{--cream:#f8f0dc;--cream-card:#fffaf0;--brown:#3d2417;--brown-soft:#5a3d2b;--brown-dark:#2a160c;--gold:#b07d24;--gold-light:#c9a24b;--line:#d8bf92}
+:root{
+  --paper:#f7efdc; --ink:#3d2417; --muted:#7a5a35;
+  --gold:#a87b24; --gold2:#c9a45c; --gold3:#e3c98a;
+}
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:var(--cream);color:var(--brown);font-family:'Lora',Georgia,serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(ellipse 90% 55% at 50% 0%,rgba(201,162,75,.16),transparent 60%),radial-gradient(ellipse 120% 90% at 50% 110%,rgba(61,36,23,.08),transparent 55%),radial-gradient(circle at 1px 1px,rgba(176,125,36,.07) 1px,transparent 0),repeating-linear-gradient(0deg,rgba(61,36,23,.02) 0 1px,transparent 1px 5px);background-size:100% 100%,100% 100%,24px 24px,100% 5px}
-main{position:relative;max-width:54rem;margin:0 auto;padding:2.5rem 1.25rem 0}
-@media(min-width:640px){main{padding:3.5rem 2rem 0}}
-.serif{font-family:'Playfair Display','Lora',Georgia,serif}
-.ui{font-family:'Be Vietnam Pro',system-ui,sans-serif}
-.orn{display:flex;align-items:center;justify-content:center;gap:.75rem}
-.orn .ln{height:1px;width:3.5rem}
-.orn .l{background:linear-gradient(to right,transparent,var(--gold))}
-.orn .r{background:linear-gradient(to left,transparent,var(--gold))}
-.orn .d1{width:.375rem;height:.375rem;transform:rotate(45deg);border:1px solid var(--gold)}
-.orn .d2{width:.625rem;height:.625rem;transform:rotate(45deg);background:var(--gold);box-shadow:0 0 0 4px var(--cream)}
-@media(min-width:640px){.orn .ln{width:6rem}}
-header{position:relative;padding:2.5rem 1rem;text-align:center}
-@media(min-width:640px){header{padding:3.5rem 3rem}}
-.corner{position:absolute;width:2.25rem;height:2.25rem;border-color:var(--gold);opacity:.8}
-.corner2{position:absolute;width:1.5rem;height:1.5rem;border-color:var(--gold);opacity:.4}
-.tl{left:0;top:0;border-left:1px solid;border-top:1px solid}.tr{right:0;top:0;border-right:1px solid;border-top:1px solid}
-.bl{left:0;bottom:0;border-left:1px solid;border-bottom:1px solid}.br{right:0;bottom:0;border-right:1px solid;border-bottom:1px solid}
-.tl2{left:.375rem;top:.375rem}.tr2{right:.375rem;top:.375rem}.bl2{left:.375rem;bottom:.375rem}.br2{right:.375rem;bottom:.375rem}
-.mid-d{position:absolute;left:50%;width:.625rem;height:.625rem;transform:translate(-50%,-50%) rotate(45deg);border:1px solid var(--gold);background:var(--cream)}
-h1{margin-top:2rem;font-size:clamp(.9rem,3.8vw,1.15rem);font-weight:600;letter-spacing:.42em;text-indent:.42em;color:var(--gold)}
-.title1{margin-top:1.75rem;white-space:nowrap;font-size:clamp(1.75rem,10vw,3.4rem);font-weight:700;line-height:1.15;letter-spacing:-.01em}
-.title2{white-space:nowrap;font-size:clamp(1.75rem,10vw,3.4rem);font-weight:600;font-style:italic;line-height:1.15;color:var(--gold)}
-.lead{max-width:36rem;margin:2.25rem auto 0;font-size:1.1rem;font-style:italic;line-height:1.9;color:var(--brown-soft)}
-.subtitle{margin-top:1.75rem;font-size:clamp(1.15rem,5vw,1.6rem);font-weight:600;line-height:1.4}
-figure{margin-top:2.5rem}
-.frame{border:1px solid var(--gold);padding:.5rem;background:linear-gradient(180deg,#fffaf0,#f6ead0);box-shadow:0 30px 60px -28px rgba(61,36,23,.55),inset 0 0 0 1px rgba(176,125,36,.45)}
-.frame-in{border:1px solid var(--line);padding:.375rem}
-.frame img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
-.frame img.trump{object-position:center 30%}
-@media(min-width:640px){.frame{padding:.75rem}.frame-in{padding:.5rem}.frame img{aspect-ratio:16/10}}
-.years{margin-top:2rem;display:flex;align-items:center;justify-content:center;gap:1rem}
-.years .ln{height:1px;flex:1;max-width:4rem}
-.years span{font-size:clamp(1.9rem,8.5vw,3.25rem);font-weight:700;text-transform:uppercase;line-height:1;letter-spacing:.22em;text-indent:.22em;color:var(--gold)}
-.intro{max-width:42rem;margin:3.5rem auto 0;text-align:center;font-size:clamp(1.35rem,5.4vw,1.9rem);font-weight:500;font-style:italic;line-height:1.7}
-.intro .fl{display:block;margin-bottom:1.25rem;font-size:1.1rem;font-style:normal;color:var(--gold)}
-section{margin-top:3rem;text-align:center}
-.gap{margin-top:4rem}
-.roman{font-size:.95rem;font-weight:600;letter-spacing:.55em;text-indent:.55em;color:var(--gold)}
-h2{margin-top:.75rem;font-size:clamp(2rem,8vw,3rem);font-weight:700;line-height:1.2}
-.rule{width:4rem;height:1px;background:var(--gold);margin:1.5rem auto 0}
-.body{max-width:42rem;margin:2rem auto 0;text-align:left;font-size:1.08rem;line-height:1.95;color:var(--brown-soft)}
-.body+.body{margin-top:1.5rem}
-@media(min-width:640px){.body{text-align:justify;font-size:1.15rem;line-height:2.05}}
-.drop::first-letter{font-family:'Playfair Display',serif;font-weight:700;float:left;font-size:3.45em;line-height:.78;padding:.1em .16em 0 0;color:var(--gold)}
-.caption{max-width:36rem;margin:1.25rem auto 0;padding:0 .5rem;font-size:1rem;font-style:italic;line-height:1.7;color:var(--brown-soft)}
-.values{margin-top:2.25rem;display:grid;grid-template-columns:1fr 1fr;gap:.875rem}
-@media(min-width:1024px){.values{grid-template-columns:repeat(4,1fr)}}
-.card{display:flex;flex-direction:column;align-items:center;border:1px solid var(--line);background:var(--cream-card);padding:1.75rem .75rem;box-shadow:0 14px 34px -20px rgba(61,36,23,.4);transition:.3s}
-.card:hover{transform:translateY(-.375rem);border-color:var(--gold)}
-.ic{width:4rem;height:4rem;display:flex;align-items:center;justify-content:center;border-radius:50%;border:1px solid var(--gold);background:var(--cream);color:var(--gold);box-shadow:inset 0 0 0 4px var(--cream),inset 0 0 0 5px var(--line);font-size:1.6rem}
-.card p{margin-top:1.25rem;font-size:1.05rem;font-weight:600;line-height:1.4}
-.form{max-width:42rem;margin:2.25rem auto 0;border:1px solid var(--line);background:var(--cream-card);padding:1.75rem 1.25rem;text-align:left;box-shadow:0 14px 34px -20px rgba(61,36,23,.4)}
-.form label{display:block;font-size:.875rem;font-weight:600}
-.form input,.form textarea{width:100%;margin:.5rem 0 1.25rem;border:1px solid var(--line);background:var(--cream);padding:.625rem .875rem;font:inherit;font-size:1rem;color:var(--brown);outline:none}
-.form input:focus,.form textarea:focus{border-color:var(--gold)}
-.form button{background:var(--brown);color:#f7ead0;border:0;padding:.75rem 1.5rem;font-size:.875rem;font-weight:600;text-transform:uppercase;letter-spacing:.16em;cursor:pointer}
-.form button:hover{background:var(--brown-dark)}
-.saved{margin-top:1rem;font-size:.875rem;font-weight:500;color:var(--gold)}
-.list{max-width:42rem;margin:2rem auto 0;text-align:left;list-style:none}
-.list li{border:1px solid var(--line);background:var(--cream-card);padding:1.25rem;margin-bottom:1rem;line-height:1.85;color:var(--brown-soft);white-space:pre-wrap;overflow-wrap:anywhere}
-.list .nm{margin-top:.75rem;font-weight:600;color:var(--brown)}
-.empty{text-align:center;color:var(--brown-soft)}
-.quote{position:relative;margin-top:4rem;background:var(--brown-dark);padding:4rem 1.25rem}
-.quote:before{content:"";position:absolute;inset:.75rem;border:1px solid rgba(201,162,75,.45)}
-blockquote{position:relative;max-width:42rem;margin:0 auto;padding-top:3rem;text-align:center}
-blockquote .qm{position:absolute;left:50%;top:0;transform:translateX(-50%);font-size:7rem;line-height:.55;color:rgba(201,162,75,.2)}
-.qorn{display:flex;align-items:center;justify-content:center;gap:.75rem;position:relative}
-.qorn .ln{width:3rem;height:1px;background:var(--gold-light);opacity:.8}
-.qorn .d{width:.5rem;height:.5rem;transform:rotate(45deg);background:var(--gold-light)}
-blockquote p{margin:2rem 0;font-size:clamp(1.45rem,6vw,2.35rem);font-weight:500;font-style:italic;line-height:1.6;color:#f7ead0}
-@media(min-width:640px){.quote{padding:6rem 2rem}.quote:before{inset:1rem}}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Be Vietnam Pro",sans-serif;color:var(--ink);line-height:1.85;
+  background:
+    radial-gradient(1100px 520px at 50% -120px,rgba(227,201,138,.55),transparent 65%),
+    radial-gradient(800px 500px at 110% 40%,rgba(201,164,92,.16),transparent 60%),
+    radial-gradient(800px 500px at -10% 75%,rgba(201,164,92,.16),transparent 60%),
+    linear-gradient(180deg,#fbf4e2,var(--paper) 30%,#f3e7cb);
+  min-height:100vh;
+}
+.dust{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.dust i{position:absolute;bottom:-12px;border-radius:50%;background:radial-gradient(circle,#f2d98c,rgba(201,164,92,0));animation:rise linear infinite;opacity:0}
+@keyframes rise{0%{transform:translateY(0) translateX(0);opacity:0}12%{opacity:.85}100%{transform:translateY(-105vh) translateX(36px);opacity:0}}
+.frame{position:relative;z-index:1;max-width:860px;margin:26px auto;padding:0 14px}
+.sheet{
+  position:relative;background:linear-gradient(180deg,rgba(255,252,244,.92),rgba(255,248,232,.88));
+  border:1px solid var(--gold2);outline:1px solid rgba(201,164,92,.35);outline-offset:7px;
+  box-shadow:0 30px 70px rgba(93,60,20,.20),inset 0 0 90px rgba(201,164,92,.10);
+  padding:64px 30px 56px;
+}
+.corner{position:absolute;width:34px;height:34px;border-color:var(--gold);border-style:solid;opacity:.85}
+.c-tl{top:12px;left:12px;border-width:2px 0 0 2px}.c-tr{top:12px;right:12px;border-width:2px 2px 0 0}
+.c-bl{bottom:12px;left:12px;border-width:0 0 2px 2px}.c-br{bottom:12px;right:12px;border-width:0 2px 2px 0}
+.wrap{max-width:680px;margin:0 auto}
+header{text-align:center}
+.eyebrow{letter-spacing:.42em;text-indent:.42em;font-size:13px;font-weight:500;color:var(--gold);text-transform:uppercase}
+.orn{display:flex;align-items:center;gap:14px;justify-content:center;margin:20px auto;color:var(--gold)}
+.orn::before,.orn::after{content:"";height:1px;width:110px;background:linear-gradient(90deg,transparent,var(--gold2))}
+.orn::after{background:linear-gradient(90deg,var(--gold2),transparent)}
+.orn span{font-size:15px;animation:twinkle 2.6s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.55;transform:scale(.92)}50%{opacity:1;transform:scale(1.15)}}
+h1{font-family:"Playfair Display",serif;font-weight:900;line-height:1.14;color:#2e1a0e}
+h1 .l1{display:block;font-size:clamp(40px,9vw,64px)}
+h1 .l2{display:block;font-size:clamp(34px,7.6vw,54px);font-style:italic;font-weight:700;white-space:nowrap;
+  background:linear-gradient(100deg,#8a5f14,#c9973f 45%,#e8cf8f 55%,#a87b24);
+  background-size:220% auto;animation:shine 5s linear infinite;
+  -webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.1em}
+@keyframes shine{to{background-position:220% center}}
+.subtitle{margin-top:16px;font-family:"Playfair Display",serif;font-style:italic;font-size:clamp(17px,4.4vw,21px);color:var(--muted)}
+figure{margin:38px auto 0;text-align:center}
+figure img{width:100%;display:block;border:1px solid var(--gold2);padding:8px;background:#fffdf6;
+  box-shadow:0 22px 45px rgba(93,60,20,.22);transition:transform .6s ease,box-shadow .6s ease}
+figure img:hover{transform:scale(1.012);box-shadow:0 28px 55px rgba(93,60,20,.28)}
+figcaption{margin-top:14px;letter-spacing:.5em;text-indent:.5em;font-size:15px;font-weight:500;color:var(--gold);
+  font-variant-numeric:lining-nums;line-height:1.7;padding:4px 0;overflow:visible}
+.heart{text-align:center;color:var(--gold);font-size:24px;line-height:1.4;margin:16px auto 4px;
+  animation:twinkle 2.6s ease-in-out infinite}
+.intro{margin:14px auto 0;text-align:center;font-family:"Playfair Display",serif;
+  font-size:clamp(19px,4.8vw,23px);line-height:1.8;color:#4a2c18}
+section{margin-top:74px}
+header,section,footer{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}
+header.show,section.show,footer.show{opacity:1;transform:none}
+.roman{text-align:center;font-family:"Playfair Display",serif;font-size:17px;letter-spacing:.35em;text-indent:.35em;color:var(--gold)}
+h2{text-align:center;font-family:"Playfair Display",serif;font-size:clamp(28px,6.6vw,40px);font-weight:800;line-height:1.3;margin-top:8px;color:#2e1a0e}
+.rule{display:flex;align-items:center;gap:12px;justify-content:center;margin:20px auto 30px;color:var(--gold)}
+.rule::before,.rule::after{content:"";height:1px;width:90px;background:linear-gradient(90deg,transparent,var(--gold2))}
+.rule::after{background:linear-gradient(90deg,var(--gold2),transparent)}
+.rule i{width:8px;height:8px;background:var(--gold);transform:rotate(45deg);display:block;animation:twinkle 2.6s ease-in-out infinite}
+p.body{font-size:17.5px;font-weight:300;text-align:justify;margin-bottom:20px;line-height:1.85}
+p.body strong{font-weight:500}
+p.drop::first-letter{font-family:"Playfair Display",serif;font-weight:900;font-size:3.4em;float:left;line-height:.82;padding:6px 12px 0 0;color:var(--gold)}
+.gap{margin-top:74px}
+.chart{margin:44px auto 6px;padding:32px 24px 24px;border:1px solid var(--gold2);
+  background:rgba(255,252,244,.75);box-shadow:0 0 0 5px rgba(201,164,92,.12),0 18px 38px rgba(93,60,20,.12);
+  font-family:"Playfair Display",serif;font-variant-numeric:lining-nums}
+.chart h3{text-align:center;font-size:clamp(21px,5.4vw,26px);line-height:1.4}
+.chart .sub{text-align:center;font-style:italic;font-size:15px;color:var(--muted);margin:8px 0 28px;line-height:1.6}
+.row{margin-bottom:16px}
+.row .lab{display:flex;justify-content:space-between;gap:12px;font-size:16px;line-height:1.5}
+.row .num{white-space:nowrap;color:#5c3d1e}
+.track{height:11px;background:#e8dcc2;margin-top:6px;overflow:hidden}
+.fill{height:100%;background:linear-gradient(90deg,#7c5c36,#a07c4c);
+  transform:scaleX(0);transform-origin:left center;transition:transform 1.4s cubic-bezier(.22,.8,.3,1)}
+.chart.show .fill{transform:scaleX(1)}
+.chart.show .row:nth-of-type(2) .fill{transition-delay:.1s}
+.chart.show .row:nth-of-type(3) .fill{transition-delay:.2s}
+.chart.show .row:nth-of-type(4) .fill{transition-delay:.3s}
+.chart.show .row:nth-of-type(5) .fill{transition-delay:.4s}
+.chart.show .row:nth-of-type(6) .fill{transition-delay:.5s}
+.chart.show .row:nth-of-type(7) .fill{transition-delay:.6s}
+.chart.show .row:nth-of-type(8) .fill{transition-delay:.7s}
+.chart.show .row:nth-of-type(9) .fill{transition-delay:.8s}
+.chart.show .row:nth-of-type(10) .fill{transition-delay:.9s}
+.chart.show .row:nth-of-type(11) .fill{transition-delay:1s}
+.row.top .lab{font-size:18px}
+.row.top .num{color:var(--gold);font-weight:800}
+.row.top .track{height:17px}
+.row.top .fill{background:linear-gradient(90deg,#8a5f14,#d9b45f 70%,#eed493);background-size:220% auto;animation:shine 4s linear infinite}
+.chart .note{text-align:center;font-style:italic;font-size:13px;color:var(--muted);margin-top:20px;line-height:1.65}
+.caption{margin-top:14px;text-align:center;font-style:italic;font-size:15px;color:var(--muted);line-height:1.65}
+.values{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:6px}
+.value{border:1px solid rgba(201,164,92,.65);background:rgba(255,252,244,.7);padding:30px 16px 26px;text-align:center;
+  box-shadow:inset 0 0 0 4px rgba(201,164,92,.08);transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
+.value:hover,.value:active{transform:translateY(-6px);border-color:var(--gold);
+  box-shadow:0 16px 30px rgba(93,60,20,.18),inset 0 0 0 4px rgba(201,164,92,.14)}
+.value .ic{font-size:30px;color:var(--gold);line-height:1.3}
+.value .name{margin-top:14px;font-family:"Playfair Display",serif;font-weight:700;font-size:19px;line-height:1.5}
+.reflect{border:1px solid var(--gold2);background:rgba(255,252,244,.75);padding:28px 22px;box-shadow:0 0 0 5px rgba(201,164,92,.10)}
+.reflect textarea{width:100%;min-height:120px;resize:vertical;border:1px solid rgba(168,123,36,.5);background:#fffdf6;
+  padding:14px 16px;font-family:"Be Vietnam Pro",sans-serif;font-size:16px;line-height:1.7;color:var(--ink);outline:none}
+.reflect textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,164,92,.22)}
+.reflect button{margin-top:16px;width:100%;border:1px solid #8a5f14;cursor:pointer;padding:14px;
+  font-family:"Playfair Display",serif;font-size:17px;font-weight:700;letter-spacing:.06em;color:#fff8e6;
+  background:linear-gradient(180deg,#b98a2e,#8a5f14);box-shadow:0 10px 22px rgba(138,95,20,.30)}
+.reflect button:active{transform:translateY(1px)}
+.saved{margin-top:20px;display:grid;gap:12px}
+.saved article{border-left:3px solid var(--gold2);background:rgba(247,239,220,.8);padding:12px 16px;font-size:15.5px;white-space:pre-wrap;line-height:1.7}
+.saved time{display:block;font-size:12.5px;color:var(--muted);margin-bottom:4px;letter-spacing:.08em}
+footer{margin-top:80px;text-align:center;color:var(--muted)}
+footer .fin{font-family:"Playfair Display",serif;font-style:italic;font-size:17px;line-height:1.6}
+@media(max-width:560px){
+  .frame{margin:14px auto;padding:0 8px}
+  .sheet{padding:48px 20px 44px;outline-offset:5px}
+  p.body{font-size:16.5px}
+  .values{grid-template-columns:1fr}
+  .chart{padding:26px 16px 20px}
+  .row .lab{font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  header,section,footer{opacity:1;transform:none}
+  .fill{transform:none}
+}
 </style>
+<noscript><style>header,section,footer{opacity:1;transform:none}.fill{transform:none}</style></noscript>
 </head>
 <body>
-<main>
+<div class="frame"><main class="sheet">
+<span class="corner c-tl"></span><span class="corner c-tr"></span><span class="corner c-bl"></span><span class="corner c-br"></span>
+<div class="wrap">
+
 <header>
-<span class="corner tl"></span><span class="corner2 tl tl2"></span>
-<span class="corner tr"></span><span class="corner2 tr tr2"></span>
-<span class="corner bl"></span><span class="corner2 bl bl2"></span>
-<span class="corner br"></span><span class="corner2 br br2"></span>
-<span class="mid-d" style="top:0"></span><span class="mid-d" style="bottom:0;transform:translate(-50%,50%) rotate(45deg)"></span>
-<div class="orn"><span class="ln l"></span><span class="d1"></span><span class="d2"></span><span class="d1"></span><span class="ln r"></span></div>
-<h1 class="ui">THIÊN THƯ CỔ ĐẠI</h1>
-<p class="serif title1">Minh Triết</p>
-<p class="serif title2">Vượt Thời Gian</p>
-<p class="lead">Một quyển sách cổ được viết cách đây hơn 3500 năm, vẫn còn nguyên giá trị soi đường cho nhân thế. Lời khôn ngoan không tàn phai theo năm tháng.</p>
-<div class="gap" style="margin-top:2.25rem"><div class="orn"><span class="ln l"></span><span class="d1"></span><span class="d2"></span><span class="d1"></span><span class="ln r"></span></div></div>
-<p class="serif subtitle">Kinh Thánh - Quyển sách của sự khôn ngoan</p>
+  <div class="eyebrow">Thiên Thư Cổ Đại</div>
+  <div class="orn"><span>◆</span></div>
+  <h1><span class="l1">Minh Triết</span><span class="l2">Vượt Thời Gian</span></h1>
+  <p class="subtitle">Kinh Thánh — Quyển sách của sự khôn ngoan</p>
+  <figure>
+    <img src="image_5036dda4407f.webp" alt="Kinh Thánh">
+    <figcaption>3500 NĂM</figcaption>
+  </figure>
+  <div class="heart">❦</div>
+  <p class="intro">Không chỉ là một tác phẩm văn học, đây là kho tàng minh triết được đúc kết từ sự chiêm nghiệm sâu sắc về vũ trụ và con người.</p>
 </header>
 
-<figure>
-<div class="frame"><div class="frame-in"><img src="image_5036dda4407f.webp" alt="Kinh Thánh"></div></div>
-<figcaption class="years"><span class="ln l" style="background:linear-gradient(to right,transparent,var(--gold))"></span><span class="serif">3500 NĂM</span><span class="ln" style="background:linear-gradient(to left,transparent,var(--gold))"></span></figcaption>
-</figure>
-
-<p class="serif intro"><span class="fl">❦</span>Không chỉ là một tác phẩm văn học, đây là kho tàng minh triết được đúc kết từ sự chiêm nghiệm sâu sắc về vũ trụ và con người.</p>
-
-<div class="gap"><div class="orn"><span class="ln l"></span><span class="d1"></span><span class="d2"></span><span class="d1"></span><span class="ln r"></span></div></div>
 <section>
-<p class="serif roman">I</p>
-<h2 class="serif">Niên Đại &amp; Cội Nguồn</h2><div class="rule"></div>
-<p class="body drop">Ra đời vào khoảng 1500 TCN, thuộc thời đại văn minh cổ đại huy hoàng nhất của nhân loại. Là quyển sách bán chạy nhất thế giới với hơn 7 tỷ bản, được dịch ra khoảng 2400 ngôn ngữ khác nhau và cũng là quyển sách được viết bởi 36 tác giả trong 1600 năm</p>
+  <p class="roman">I</p>
+  <h2>Niên Đại &amp; Cội Nguồn</h2>
+  <div class="rule"><i></i></div>
+  <p class="body drop">Ra đời vào khoảng 1500 TCN, thuộc thời đại văn minh cổ đại huy hoàng nhất của nhân loại. Là quyển sách bán chạy nhất thế giới với hơn 7 tỷ bản, được dịch ra khoảng 2400 ngôn ngữ khác nhau và cũng là quyển sách được viết bởi 36 tác giả trong 1600 năm.</p>
+
+  <div class="chart" id="chart">
+    <h3>Top 10 Sách Bán Chạy Nhất<br>Mọi Thời Đại</h3>
+    <p class="sub">Số bản ước tính đã bán và phát hành trên toàn thế giới</p>
+    <div class="row top"><div class="lab"><span><b>1. Kinh Thánh</b></span><span class="num">5–7 tỷ bản</span></div><div class="track"><div class="fill" style="width:100%"></div></div></div>
+    <div class="row"><div class="lab"><span>2. Mao Trạch Đông Tuyển Tập</span><span class="num">900 triệu</span></div><div class="track"><div class="fill" style="width:13%"></div></div></div>
+    <div class="row"><div class="lab"><span>3. Từ Điển Tân Hoa</span><span class="num">567 triệu</span></div><div class="track"><div class="fill" style="width:8.1%;min-width:18px"></div></div></div>
+    <div class="row"><div class="lab"><span>4. Don Quixote</span><span class="num">500 triệu</span></div><div class="track"><div class="fill" style="width:7.1%;min-width:16px"></div></div></div>
+    <div class="row"><div class="lab"><span>5. Hai Kinh Thành</span><span class="num">200 triệu+</span></div><div class="track"><div class="fill" style="width:2.9%;min-width:10px"></div></div></div>
+    <div class="row"><div class="lab"><span>6. Hoàng Tử Bé</span><span class="num">200 triệu</span></div><div class="track"><div class="fill" style="width:2.9%;min-width:10px"></div></div></div>
+    <div class="row"><div class="lab"><span>7. Nhà Giả Kim</span><span class="num">150 triệu</span></div><div class="track"><div class="fill" style="width:2.1%;min-width:8px"></div></div></div>
+    <div class="row"><div class="lab"><span>8. Harry Potter và Hòn Đá Phù Thủy</span><span class="num">120 triệu</span></div><div class="track"><div class="fill" style="width:1.7%;min-width:7px"></div></div></div>
+    <div class="row"><div class="lab"><span>9. Mười Người Da Đen Nhỏ</span><span class="num">100 triệu</span></div><div class="track"><div class="fill" style="width:1.4%;min-width:6px"></div></div></div>
+    <div class="row"><div class="lab"><span>10. Hồng Lâu Mộng</span><span class="num">100 triệu</span></div><div class="track"><div class="fill" style="width:1.4%;min-width:6px"></div></div></div>
+    <p class="note">Số liệu ước tính theo 【entity-Guinness World Records¦canonical_name=Guinness World Records】 và các bảng xếp hạng sách bán chạy mọi thời đại.</p>
+  </div>
 </section>
-<!-- Biểu đồ Top 10 sách bán chạy nhất mọi thời đại -->
-<div style="max-width:680px;margin:44px auto 10px;padding:30px 24px 22px;border:1px solid #c9a45c;background:rgba(255,252,244,.65);box-shadow:0 0 0 5px rgba(201,164,92,.12);font-family:'Playfair Display',serif;color:#3d2417;">
-  <div style="text-align:center;font-size:24px;font-weight:700;line-height:1.35;">Top 10 Sách Bán Chạy Nhất<br>Mọi Thời Đại</div>
-  <div style="text-align:center;font-style:italic;font-size:15px;color:#7a5a35;margin:8px 0 26px;">Số bản ước tính đã bán và phát hành trên toàn thế giới</div>
 
-  <div style="margin-bottom:18px;">
-    <div style="display:flex;justify-content:space-between;gap:12px;font-size:17px;"><span><b>1. Kinh Thánh</b></span><b style="color:#a87b24;white-space:nowrap;">5–7 tỷ bản</b></div>
-    <div style="height:16px;background:#e8dcc2;margin-top:6px;"><div style="height:100%;width:100%;background:linear-gradient(90deg,#a87b24,#d9b45f);"></div></div>
+<div class="orn gap"><span>◆</span></div>
+
+<section style="margin-top:0">
+  <p class="roman">II</p>
+  <h2>Sức Ảnh Hưởng Vượt Thời Gian</h2>
+  <div class="rule"><i></i></div>
+  <p class="body drop">Không một quyển sách nào trong lịch sử nhân loại có sức ảnh hưởng sâu rộng như Kinh Thánh. Đây là quyển sách bán chạy nhất mọi thời đại, với số bản in ước tính từ 5 đến 7 tỷ bản.</p>
+  <p class="body">Từ những trang sách cổ ấy, vô số tác phẩm nổi tiếng đã ra đời. <strong>Ben-Hur</strong> lấy câu chuyện về Chúa Giê-su làm trung tâm. <strong>Biên Niên Sử Narnia</strong> của C. S. Lewis mang hình bóng câu chuyện cứu chuộc trong Kinh Thánh. Ngay cả <strong>Nhà Giả Kim</strong> của 【entity-Paulo Coelho¦canonical_name=Paulo Coelho】, một trong những tiểu thuyết được đọc nhiều nhất thế giới, cũng đầy những hình ảnh và bài học bắt nguồn từ Kinh Thánh, từ nhân vật Mên-chi-xê-đéc trong sách Sáng Thế đến lời dạy “kho báu của con ở đâu, lòng con cũng ở đó”.</p>
+  <p class="body">Nhiều tác phẩm nổi tiếng còn phải nương nhờ ánh sáng của nó để tỏa sáng. Còn Kinh Thánh, sau hơn 3500 năm, vẫn đứng đó, là nguồn cội.</p>
+</section>
+
+<div class="orn gap"><span>◆</span></div>
+
+<section style="margin-top:0">
+  <p class="roman">III</p>
+  <h2>Quyển Sách Quyền Lực Nhất</h2>
+  <div class="rule"><i></i></div>
+  <figure style="margin-top:0">
+    <img src="trump.jpg" alt="Tổng thống 【entity-Donald Trump¦canonical_name=Donald Trump】 đặt tay lên Kinh Thánh tuyên thệ nhậm chức">
+    <p class="caption">Tổng thống 【entity-Donald Trump¦canonical_name=Donald Trump】 đặt tay lên Kinh Thánh tuyên thệ nhậm chức, năm 2017.</p>
+  </figure>
+  <p class="body" style="margin-top:30px">Ngay cả người được xem là quyền lực nhất thế giới cũng phải cúi đầu trước quyển sách này. Từ George Washington, vị tổng thống đầu tiên của nước Mỹ, đến nay, các tổng thống Mỹ đều đặt tay lên Kinh Thánh khi tuyên thệ nhậm chức.</p>
+  <p class="body">Năm 2017, Tổng thống 【entity-Donald Trump¦canonical_name=Donald Trump】 tuyên thệ với tay đặt trên hai cuốn Kinh Thánh: một cuốn từng được Abraham Lincoln dùng khi nhậm chức, và một cuốn do chính mẹ ông tặng.</p>
+</section>
+
+<div class="orn gap"><span>◆</span></div>
+
+<section style="margin-top:0">
+  <p class="roman">IV</p>
+  <h2>Bốn Giá Trị Cốt Lõi</h2>
+  <div class="rule"><i></i></div>
+  <div class="values">
+    <div class="value"><div class="ic">✦</div><div class="name">Khôn Ngoan<br>Thông Sáng</div></div>
+    <div class="value"><div class="ic">❖</div><div class="name">Hiểu Về<br>Quá Khứ</div></div>
+    <div class="value"><div class="ic">☀</div><div class="name">Soi Sáng<br>Tương Lai</div></div>
+    <div class="value"><div class="ic">❀</div><div class="name">Sống Vui Vẻ<br>Bình An</div></div>
   </div>
+</section>
 
-  <div style="margin-bottom:15px;">
-    <div style="display:flex;justify-content:space-between;gap:12px;font-size:16px;"><span>2. Mao Trạch Đông Tuyển Tập</span><span style="white-space:nowrap;">900 triệu</span></div>
-    <div style="height:11px;background:#e8dcc2;margin-top:5px;"><div style="height:100%;width:13%;background:#8a6a45;"></div></div>
+<div class="orn gap"><span>◆</span></div>
+
+<section style="margin-top:0">
+  <h2>Dòng Suy Ngẫm Của Bạn</h2>
+  <div class="rule"><i></i></div>
+  <div class="reflect">
+    <textarea id="note" placeholder="Viết dòng suy ngẫm của bạn..."></textarea>
+    <button id="save" type="button">Lưu Suy Ngẫm</button>
+    <div class="saved" id="saved"></div>
   </div>
+</section>
 
-  <div style="margin-bottom:15px;">
-    <div style="display:flex;justify-content:space-between;gap:12px;font-size:16px;"><span>3. Từ Điển Tân Hoa</span><span style="white-space:nowrap;">567 triệu</span></div>
-    <div style="height:11px;background:#e8dcc2;margin-top:5px;"><div style="height:100%;width:8.1%;min-width:18px;background:#8a6a45;"></div></div>
-  </div>
+<footer>
+  <div class="orn"><span>❦</span></div>
+  <p class="fin">Thiên Thư Cổ Đại — Minh Triết Vượt Thời Gian</p>
+</footer>
 
-  <div style="margin-bottom:15px;">
-    <div style="display:flex;justify-content:space-between;gap:12px;font-size:16px;"><span>4. Don Quixote</span><span style="white-space:nowrap;">500 triệu</span></div>
-    <div style="height:11px;background:#e8dcc2;margin-top:5px;"><div style="height:100%;width:7.1%;min-width:16px;background:#8a6a45;"></div></div>
-  </div>
-
-  <div style="margin-bottom:15px;">
-    <div style="display:flex;justify-content:space-between;gap:12px;font-size:16px;"><span>5. Hai Kinh Thành</span><span style="white-space:nowrap;">200 triệu+</span></div>
-    <div style="height:11px;background:#e8dcc2;margin-top:5px;"><div style="height:100%;width:2.9%;min-width:10px;background:#8a6a45;"></div></div>
-  </div>
-
-  <div style="margin-bottom:15px;">
-    <div style="display:flex;justify-content:space-between;gap:12px;font-size:16px;"><span>6. Hoàng Tử Bé</span><span style="white-space:nowrap;">200 triệu</span></div>
-    <div style="height:11px;background:#e8dcc2;margin-top:5px;"><div style="height:100%;width:2.9%;min-width:10px;background:#8a6a45;"></div></div>
-  </div>
-
-  <div style="margin-bottom:15px;">
-    <div style="display:flex;justify-content:space-between;gap:12px;font-size:16px;"><span>7. Nhà Giả Kim</span><span style="white-space:nowrap;">150 triệu</span></div>
-    <div style="height:11px;background:#e8dcc2;margin-top:5px;"><div style="height:100%;width:2.1%;min-width:8px;background:#8a6a45;"></div></div>
-  </div>
-
-  <div style="margin-bottom:15px;">
-    <div style="display:flex;justify-content:space-between;gap:12px;font-size:16px;"><span>8. Harry Potter và Hòn Đá Phù Thủy</span><span style="white-space:nowrap;">120 triệu</span></div>
-    <div style="height:11px;background:#e8dcc2;margin-top:5px;"><div style="height:100%;width:1.7%;min-width:7px;background:#8a6a45;"></div></div>
-  </div>
-
-  <div style="margin-bottom:15px;">
-    <div style="display:flex;justify-content:space-between;gap:12px;font-size:16px;"><span>9. Mười Người Da Đen Nhỏ</span><span style="white-space:nowrap;">100 triệu</span></div>
-    <div style="height:11px;background:#e8dcc2;margin-top:5px;"><div style="height:100%;width:1.4%;min-width:6px;background:#8a6a45;"></div></div>
-  </div>
-
-  <div style="margin-bottom:6px;">
-    <div style="display:flex;justify-content:space-between;gap:12px;font-size:16px;"><span>10. Hồng Lâu Mộng</span><span style="white-space:nowrap;">100 triệu</span></div>
-    <div style="height:11px;background:#e8dcc2;margin-top:5px;"><div style="height:100%;width:1.4%;min-width:6px;background:#8a6a45;"></div></div>
-  </div>
-
-  <div style="text-align:center;font-style:italic;font-size:13px;color:#7a5a35;margin-top:18px;">Số liệu ước tính theo Guinness World Records và các bảng xếp hạng sách bán chạy mọi thời đại.</div>
 </div>
-<!-- Hết biểu đồ Top 10 -->  
-
-<div class="gap"><div class="orn"><span class="ln l"></span><span class="d1"></span><span class="d2"></span><span class="d1"></span><span class="ln r"></span></div></div>
-<section style="margin-top:2.5rem">
-<p class="serif roman">II</p>
-<h2 class="serif">Sức Ảnh Hưởng Vượt Thời Gian</h2><div class="rule"></div>
-<p class="body drop">Không một quyển sách nào trong lịch sử nhân loại có sức ảnh hưởng sâu rộng như Kinh Thánh. Đây là quyển sách bán chạy nhất mọi thời đại, với số bản in ước tính từ 5 đến 7 tỷ bản.</p>
-<p class="body">Từ những trang sách cổ ấy, vô số tác phẩm nổi tiếng đã ra đời. <strong>Ben-Hur</strong> lấy câu chuyện về Chúa Giê-su làm trung tâm. <strong>Biên Niên Sử Narnia</strong> của C. S. Lewis mang hình bóng câu chuyện cứu chuộc trong Kinh Thánh. Ngay cả <strong>Nhà Giả Kim</strong> của Paulo Coelho, một trong những tiểu thuyết được đọc nhiều nhất thế giới, cũng đầy những hình ảnh và bài học bắt nguồn từ Kinh Thánh, từ nhân vật Mên-chi-xê-đéc trong sách Sáng Thế đến lời dạy “kho báu của con ở đâu, lòng con cũng ở đó”.</p>
-<p class="body">Nhiều tác phẩm nổi tiếng còn phải nương nhờ ánh sáng của nó để tỏa sáng. Còn Kinh Thánh, sau hơn 3500 năm, vẫn đứng đó, là nguồn cội.</p>
-</section>
-
-<div class="gap"><div class="orn"><span class="ln l"></span><span class="d1"></span><span class="d2"></span><span class="d1"></span><span class="ln r"></span></div></div>
-<section style="margin-top:2.5rem">
-<p class="serif roman">III</p>
-<h2 class="serif">Quyển Sách Quyền Lực Nhất</h2><div class="rule"></div>
-<figure>
-<div class="frame"><div class="frame-in"><img class="trump" src="trump.jpg" alt="Tổng thống Donald Trump đặt tay lên Kinh Thánh tuyên thệ nhậm chức"></div></div>
-<figcaption class="caption">Tổng thống Donald Trump đặt tay lên Kinh Thánh tuyên thệ nhậm chức, năm 2017.</figcaption>
-</figure>
-<p class="body drop">Ngay cả người được xem là quyền lực nhất thế giới cũng phải cúi đầu trước quyển sách này. Từ George Washington, vị tổng thống đầu tiên của nước Mỹ, đến nay, các tổng thống Mỹ đều đặt tay lên Kinh Thánh khi tuyên thệ nhậm chức.</p>
-<p class="body">Năm 2017, Tổng thống Donald Trump tuyên thệ với tay đặt trên hai cuốn Kinh Thánh: một cuốn từng được Abraham Lincoln dùng khi nhậm chức, và một cuốn do chính mẹ ông tặng.</p>
-</section>
-
-<section class="gap">
-<p class="serif roman">IV</p>
-<h2 class="serif">Bốn Giá Trị Cốt Lõi</h2><div class="rule"></div>
-<div class="values">
-<div class="card"><span class="ic">✦</span><p class="serif">Khôn Ngoan Thông Sáng</p></div>
-<div class="card"><span class="ic">❖</span><p class="serif">Hiểu Về Quá Khứ</p></div>
-<div class="card"><span class="ic">☀</span><p class="serif">Soi Sáng Tương Lai</p></div>
-<div class="card"><span class="ic">❀</span><p class="serif">Sống Vui Vẻ Bình An</p></div>
-</div>
-</section>
-
-<section class="gap">
-<div class="orn"><span class="ln l"></span><span class="d1"></span><span class="d2"></span><span class="d1"></span><span class="ln r"></span></div>
-<h2 class="serif" style="margin-top:2.5rem;font-size:clamp(1.9rem,8vw,2.9rem)">Dòng Suy Ngẫm Của Bạn</h2><div class="rule"></div>
-<form class="form" id="f">
-<label for="nm">Tên của bạn (không bắt buộc)</label>
-<input id="nm" maxlength="80" placeholder="Tên của bạn">
-<label for="tx">Điều bạn suy ngẫm</label>
-<textarea id="tx" maxlength="1000" rows="4" placeholder="Viết một dòng suy ngẫm của bạn…"></textarea>
-<button class="ui" type="submit">Lưu dòng suy ngẫm</button>
-<p class="saved" id="ok" hidden>Đã lưu dòng suy ngẫm của bạn.</p>
-</form>
-<ul class="list" id="list"></ul>
-</section>
-</main>
-
-<section class="quote" style="margin-top:4rem">
-<blockquote>
-<span class="serif qm">“</span>
-<div class="qorn"><span class="ln"></span><span class="d"></span><span class="ln"></span></div>
-<p class="serif">“Khôn ngoan là cây sự sống cho người nào nắm lấy nó, Và ai giữ chặt lấy thì được phước thay.”</p>
-<div class="qorn"><span class="ln"></span><span class="d"></span><span class="ln"></span></div>
-</blockquote>
-</section>
+</main></div>
 
 <script>
-const KEY='suy-ngam',list=document.getElementById('list');
-const load=()=>JSON.parse(localStorage.getItem(KEY)||'[]');
-function render(){const a=load();list.innerHTML=a.length?'':'<p class="empty">Chưa có dòng suy ngẫm nào.</p>';
-a.forEach(r=>{const li=document.createElement('li');li.textContent=r.text;
-if(r.name){const d=document.createElement('div');d.className='serif nm';d.textContent='— '+r.name;li.appendChild(d)}
-list.appendChild(li)})}
-document.getElementById('f').onsubmit=e=>{e.preventDefault();
-const text=document.getElementById('tx').value.trim();if(!text)return;
-const a=load();a.unshift({name:document.getElementById('nm').value.trim(),text});
-localStorage.setItem(KEY,JSON.stringify(a));
-document.getElementById('tx').value='';document.getElementById('ok').hidden=false;render()};
-render();
+// Bụi vàng bay
+(function(){
+  var dust=document.createElement('div');dust.className='dust';
+  for(var i=0;i<26;i++){
+    var d=document.createElement('i');var sz=3+Math.random()*6;
+    d.style.width=d.style.height=sz+'px';
+    d.style.left=(Math.random()*100)+'%';
+    d.style.animationDuration=(9+Math.random()*10)+'s';
+    d.style.animationDelay=(-Math.random()*14)+'s';
+    dust.appendChild(d);
+  }
+  document.body.appendChild(dust);
+})();
+
+// Hiện dần khi cuộn tới + biểu đồ chạy
+(function(){
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target);}
+    });
+  },{threshold:.1});
+  document.querySelectorAll('header,section,footer,#chart').forEach(function(el){io.observe(el);});
+})();
+
+// Lưu suy ngẫm trên trình duyệt của người xem
+var KEY="thien-thu-suy-ngam";
+function loadNotes(){try{return JSON.parse(localStorage.getItem(KEY))||[]}catch(e){return[]}}
+function renderNotes(){
+  var box=document.getElementById("saved");box.innerHTML="";
+  loadNotes().slice().reverse().forEach(function(n){
+    var a=document.createElement("article");
+    var t=document.createElement("time");t.textContent=n.when;
+    a.appendChild(t);a.appendChild(document.createTextNode(n.text));box.appendChild(a);
+  });
+}
+document.getElementById("save").addEventListener("click",function(){
+  var el=document.getElementById("note"),text=el.value.trim();
+  if(!text)return;
+  var notes=loadNotes();
+  notes.push({text:text,when:new Date().toLocaleString("vi-VN")});
+  localStorage.setItem(KEY,JSON.stringify(notes));
+  el.value="";renderNotes();
+});
+renderNotes();
 </script>
 </body>
 </html>
